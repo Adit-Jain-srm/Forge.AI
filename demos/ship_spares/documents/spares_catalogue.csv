@@ -1,0 +1,13 @@
+sku,description,category,unit_price_usd,compatible_engine,unit
+SP-1001,Main seawater pump impeller,Pump,420.00,MAN-6S50MC,each
+SP-1002,Seawater pump shaft seal kit,Pump,95.50,MAN-6S50MC,kit
+SP-2101,Fuel injector nozzle set,Fuel,1180.00,Wärtsilä-6L32,set
+SP-2102,High-pressure fuel pipe,Fuel,260.00,Wärtsilä-6L32,each
+SP-3301,Aux boiler flame detector,Boiler,540.00,Aalborg-Mission,each
+SP-3302,Aux boiler gasket pack,Boiler,75.00,Aalborg-Mission,pack
+SP-4401,Emergency fire pump coupling,Safety,310.00,Generic,each
+SP-4402,CO2 system flexible hose,Safety,145.00,Generic,each
+SP-5501,Purifier bowl disc stack,Separator,2100.00,Alfa-S816,stack
+SP-5502,Purifier gravity disc set,Separator,380.00,Alfa-S816,set
+SP-6601,Bridge windshield wiper blade,Deck,48.00,Generic,each
+SP-6602,Mooring rope 48mm x 220m,Deck,920.00,Generic,reel

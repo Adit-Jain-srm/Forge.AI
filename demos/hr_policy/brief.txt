@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything about shipboard crew policies.

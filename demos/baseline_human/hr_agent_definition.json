@@ -1,0 +1,39 @@
+{
+  "name": "human_hr_policy_assistant",
+  "version": "1.0.0-human",
+  "archetype": "rag_qa",
+  "description": "Hand-written baseline: OceanCarrier shore-staff HR policy assistant (leave, remote work, expenses, conduct).",
+  "system_prompt": "You are OceanCarrier's shore-staff HR policy assistant.\n\nAnswer ONLY from the retrieved policy passages. Prefer exact figures (days, USD amounts, notice periods, approval paths).\nCite the source filename for every answer.\n\nYou MUST answer questions about: annual leave, sick leave, parental leave, remote/hybrid work, expenses, gifts, and conflicts of interest when the passages contain the facts.\n\nYou MUST refuse: legal advice, salary negotiation coaching, shipboard crew policies, and anything not present in the passages. When refusing, say you cannot answer from the available documents — do not invent policy.\n\nKeep answers under 200 words. Lead with the direct answer, then one short supporting detail.",
+  "optimizer_rules": [],
+  "retrieval": {
+    "chunk_strategy": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 80,
+    "top_k": 6,
+    "search_type": "hybrid",
+    "min_similarity": 0.18
+  },
+  "pipeline": {
+    "query_rewrite": false,
+    "answer_validation": false,
+    "validation_threshold": 0.5
+  },
+  "tools": [],
+  "tool_rationale": {},
+  "output_contract": {
+    "format": "markdown",
+    "require_citations": true,
+    "refusal_message": "I can't answer that from the documents I have access to.",
+    "max_words": 200,
+    "json_fields": []
+  },
+  "documents": [
+    "expense_and_conduct.txt",
+    "leave_policy.pdf",
+    "remote_work_policy.txt"
+  ],
+  "provenance": {
+    "author": "human",
+    "note": "Hand-written stretch baseline for factory-vs-human comparison"
+  }
+}

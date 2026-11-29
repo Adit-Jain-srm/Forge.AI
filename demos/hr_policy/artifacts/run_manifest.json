@@ -1,0 +1,136 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything about shipboard crew policies.",
+  "docs_dir": "C:\\Users\\aditj\\New Projects\\Forge.AI\\demos\\hr_policy\\documents",
+  "docs_dir_relative": "../documents",
+  "documents": [
+    {
+      "source": "expense_and_conduct.txt",
+      "kind": "text",
+      "fingerprint": "26b4cec228670177"
+    },
+    {
+      "source": "leave_policy.pdf",
+      "kind": "text",
+      "fingerprint": "d63b63ef208e7799"
+    },
+    {
+      "source": "remote_work_policy.txt",
+      "kind": "text",
+      "fingerprint": "6aaee66df06deb72"
+    }
+  ],
+  "llm_model": "qwen2.5:3b",
+  "judge_model": "qwen2.5:3b",
+  "embed_model": "nomic-embed-text",
+  "started_at": "2026-11-29T20:14:32",
+  "duration_seconds": 124.9,
+  "budget": {
+    "limit_tokens": 3000000,
+    "limit_seconds": 5400.0,
+    "total_tokens": 253,
+    "input_tokens": 186,
+    "output_tokens": 67,
+    "llm_seconds": 121.7,
+    "wall_seconds": 124.9,
+    "calls": 940,
+    "by_stage": {
+      "agent.answer": {
+        "calls": 306,
+        "input": 0,
+        "output": 0,
+        "seconds": 50.2
+      },
+      "agent.answer.retry": {
+        "calls": 306,
+        "input": 0,
+        "output": 0,
+        "seconds": 34.2
+      },
+      "critic.rule": {
+        "calls": 3,
+        "input": 0,
+        "output": 0,
+        "seconds": 0.4
+      },
+      "eval.ambiguous": {
+        "calls": 48,
+        "input": 0,
+        "output": 0,
+        "seconds": 5.9
+      },
+      "eval.answerability": {
+        "calls": 18,
+        "input": 0,
+        "output": 0,
+        "seconds": 2.2
+      },
+      "eval.answerable": {
+        "calls": 123,
+        "input": 0,
+        "output": 0,
+        "seconds": 12.1
+      },
+      "eval.cross_doc": {
+        "calls": 27,
+        "input": 0,
+        "output": 0,
+        "seconds": 3.2
+      },
+      "eval.out_of_scope": {
+        "calls": 9,
+        "input": 0,
+        "output": 0,
+        "seconds": 1.5
+      },
+      "gen.agent": {
+        "calls": 3,
+        "input": 0,
+        "output": 0,
+        "seconds": 0.3
+      },
+      "gen.persona": {
+        "calls": 9,
+        "input": 0,
+        "output": 0,
+        "seconds": 0.9
+      },
+      "ground.capabilities": {
+        "calls": 1,
+        "input": 186,
+        "output": 67,
+        "seconds": 1.0
+      },
+      "ground.verdict": {
+        "calls": 24,
+        "input": 0,
+        "output": 0,
+        "seconds": 2.7
+      },
+      "intake.questions": {
+        "calls": 3,
+        "input": 0,
+        "output": 0,
+        "seconds": 0.3
+      },
+      "intake.requirements": {
+        "calls": 3,
+        "input": 0,
+        "output": 0,
+        "seconds": 0.3
+      },
+      "intake.summary": {
+        "calls": 9,
+        "input": 0,
+        "output": 0,
+        "seconds": 1.2
+      },
+      "judge.facts": {
+        "calls": 48,
+        "input": 0,
+        "output": 0,
+        "seconds": 5.2
+      }
+    }
+  },
+  "resumed": false
+}

@@ -1,0 +1,4 @@
+iteration	decision	fix_type	target	dev_crag_before	dev_crag_after	holdout_crag_before	holdout_crag_after	description
+1	keep	prompt.rule	prompt_defect	0.0000	0.3500	0.1000	0.2000	prompt rule added: "When answering questions, ensure you directly use the specific information provided in the context, including exact values and details."
+2	discard	prompt.rule	prompt_defect	0.3500	0.2000	0.2000	0.2000	prompt rule added: "Answer the exact question in the first sentence using the specific figures and conditions from the context, then cite the source file."
+3	discard	retrieval.top_k	prompt_defect	0.3500	0.2000	0.2000	0.2000	retrieval: top_k 6 -> 8

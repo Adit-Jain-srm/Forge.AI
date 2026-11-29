@@ -1,0 +1,206 @@
+[
+  {
+    "iteration": 1,
+    "fix_type": "prompt.rule",
+    "target_category": "prompt_defect",
+    "what_changed": "prompt rule added: \"When answering questions, ensure you directly use the specific information provided in the context, including exact values and details.\"",
+    "why": "9 dev failure(s) classified as prompt_defect: the context contained the facts but the answer missed or garbled them.",
+    "failures_addressed": [
+      "q01",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q09",
+      "q10",
+      "q12",
+      "q14"
+    ],
+    "dev_before": {
+      "total": 20,
+      "perfect": 8,
+      "acceptable": 1,
+      "missing": 2,
+      "incorrect": 9,
+      "pass_rate": 0.45,
+      "crag_score": 0.0
+    },
+    "dev_after": {
+      "total": 20,
+      "perfect": 10,
+      "acceptable": 2,
+      "missing": 3,
+      "incorrect": 5,
+      "pass_rate": 0.6,
+      "crag_score": 0.35
+    },
+    "holdout_before": {
+      "total": 10,
+      "perfect": 5,
+      "acceptable": 0,
+      "missing": 1,
+      "incorrect": 4,
+      "pass_rate": 0.5,
+      "crag_score": 0.1
+    },
+    "holdout_after": {
+      "total": 10,
+      "perfect": 6,
+      "acceptable": 0,
+      "missing": 0,
+      "incorrect": 4,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "decision": "keep",
+    "diff": {
+      "optimizer_rules": {
+        "added": "When answering questions, ensure you directly use the specific information provided in the context, including exact values and details."
+      },
+      "cases_fixed": [
+        "q01",
+        "q04",
+        "q14"
+      ],
+      "cases_broken": []
+    },
+    "usage": {
+      "tokens": 85922.0,
+      "seconds": 70.6,
+      "calls": 74.0
+    }
+  },
+  {
+    "iteration": 2,
+    "fix_type": "prompt.rule",
+    "target_category": "prompt_defect",
+    "what_changed": "prompt rule added: \"Answer the exact question in the first sentence using the specific figures and conditions from the context, then cite the source file.\"",
+    "why": "5 dev failure(s) classified as prompt_defect: the context contained the facts but the answer missed or garbled them.",
+    "failures_addressed": [
+      "q06",
+      "q07",
+      "q09",
+      "q10",
+      "q12"
+    ],
+    "dev_before": {
+      "total": 20,
+      "perfect": 10,
+      "acceptable": 2,
+      "missing": 3,
+      "incorrect": 5,
+      "pass_rate": 0.6,
+      "crag_score": 0.35
+    },
+    "dev_after": {
+      "total": 20,
+      "perfect": 10,
+      "acceptable": 1,
+      "missing": 2,
+      "incorrect": 7,
+      "pass_rate": 0.55,
+      "crag_score": 0.2
+    },
+    "holdout_before": {
+      "total": 10,
+      "perfect": 6,
+      "acceptable": 0,
+      "missing": 0,
+      "incorrect": 4,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "holdout_after": {
+      "total": 10,
+      "perfect": 6,
+      "acceptable": 0,
+      "missing": 0,
+      "incorrect": 4,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "decision": "discard",
+    "diff": {
+      "optimizer_rules": {
+        "added": "Answer the exact question in the first sentence using the specific figures and conditions from the context, then cite the source file."
+      },
+      "cases_fixed": [],
+      "cases_broken": [
+        "q14"
+      ]
+    },
+    "usage": {
+      "tokens": 104768.0,
+      "seconds": 279.2,
+      "calls": 83.0
+    }
+  },
+  {
+    "iteration": 3,
+    "fix_type": "retrieval.top_k",
+    "target_category": "prompt_defect",
+    "what_changed": "retrieval: top_k 6 -> 8",
+    "why": "5 dev failure(s) classified as prompt_defect: the context contained the facts but the answer missed or garbled them.",
+    "failures_addressed": [
+      "q06",
+      "q07",
+      "q09",
+      "q10",
+      "q12"
+    ],
+    "dev_before": {
+      "total": 20,
+      "perfect": 10,
+      "acceptable": 2,
+      "missing": 3,
+      "incorrect": 5,
+      "pass_rate": 0.6,
+      "crag_score": 0.35
+    },
+    "dev_after": {
+      "total": 20,
+      "perfect": 11,
+      "acceptable": 1,
+      "missing": 0,
+      "incorrect": 8,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "holdout_before": {
+      "total": 10,
+      "perfect": 6,
+      "acceptable": 0,
+      "missing": 0,
+      "incorrect": 4,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "holdout_after": {
+      "total": 10,
+      "perfect": 6,
+      "acceptable": 0,
+      "missing": 0,
+      "incorrect": 4,
+      "pass_rate": 0.6,
+      "crag_score": 0.2
+    },
+    "decision": "discard",
+    "diff": {
+      "retrieval": {
+        "top_k": [
+          6,
+          8
+        ]
+      },
+      "cases_fixed": [],
+      "cases_broken": [
+        "q14"
+      ]
+    },
+    "usage": {
+      "tokens": 82339.0,
+      "seconds": 66.8,
+      "calls": 66.0
+    }
+  }
+]

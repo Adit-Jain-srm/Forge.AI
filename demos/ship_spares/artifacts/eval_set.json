@@ -1,0 +1,709 @@
+{
+  "name": "ship_spares_assistant_evals",
+  "cases": [
+    {
+      "id": "q01",
+      "question": "How many days do I have for pump category SP-100x?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_nordic_marine.pdf"
+      ],
+      "references": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "start": 140,
+          "end": 180,
+          "text": "Pump category (SP-100x): 5 business days"
+        }
+      ],
+      "key_facts": [
+        "5 business days"
+      ],
+      "reference_answer": "5 business days",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_nordic_marine.pdf::0"
+    },
+    {
+      "id": "q02",
+      "question": "How many business days do I get for the safety category SP-440x?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_nordic_marine.pdf"
+      ],
+      "references": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "start": 247,
+          "end": 289,
+          "text": "Safety category (SP-440x): 7 business days"
+        }
+      ],
+      "key_facts": [
+        "7 business days"
+      ],
+      "reference_answer": "7 business days",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_nordic_marine.pdf::0"
+    },
+    {
+      "id": "q03",
+      "question": "How many business days do I get for the separator category?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 164,
+          "end": 228,
+          "text": "- Separator category (SP-550x): 18 business days (factory order)"
+        }
+      ],
+      "key_facts": [
+        "18 business days"
+      ],
+      "reference_answer": "18 business days",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q04",
+      "question": "How many business days do I get for the deck category SP-660x?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 229,
+          "end": 271,
+          "text": "- Deck category (SP-660x): 4 business days"
+        }
+      ],
+      "key_facts": [
+        "4 business days"
+      ],
+      "reference_answer": "4 business days",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q05",
+      "question": "What do I get for the packing list category?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 527,
+          "end": 597,
+          "text": "Provides packing list and certificate of conformity with each shipment"
+        }
+      ],
+      "key_facts": [
+        "Provides packing list and certificate of conformity with each shipment"
+      ],
+      "reference_answer": "1 business day",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q06",
+      "question": "How much does the separator category SP-5501 cost?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 1208,
+          "end": 1313,
+          "text": "Row 9 | sku: SP-5501 | description: Purifier bowl disc stack | category: Separator | unit_price_usd: 2100"
+        }
+      ],
+      "key_facts": [
+        "unit_price_usd: 2100"
+      ],
+      "reference_answer": "2100 USD",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::8"
+    },
+    {
+      "id": "q07",
+      "question": "What engine is compatible with the set?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 1469,
+          "end": 1514,
+          "text": "00 | compatible_engine: Alfa-S816 | unit: set"
+        }
+      ],
+      "key_facts": [
+        "Alfa-S816"
+      ],
+      "reference_answer": "The compatible engine is Alfa-S816.",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::9"
+    },
+    {
+      "id": "q08",
+      "question": "How much does the pump category SP-1001 cost?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 8,
+          "end": 102,
+          "text": "sku: SP-1001 | description: Main seawater pump impeller | category: Pump | unit_price_usd: 420"
+        }
+      ],
+      "key_facts": [
+        "unit_price_usd: 420"
+      ],
+      "reference_answer": "420 USD",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::0"
+    },
+    {
+      "id": "q09",
+      "question": "How much does the safety category SP-4401 cost?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 918,
+          "end": 1015,
+          "text": "sku: SP-4401 | description: Emergency fire pump coupling | category: Safety | unit_price_usd: 310"
+        }
+      ],
+      "key_facts": [
+        "unit_price_usd: 310"
+      ],
+      "reference_answer": "310 USD",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::6"
+    },
+    {
+      "id": "q10",
+      "question": "How much does the fuel category SP-2101 cost?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 309,
+          "end": 401,
+          "text": "sku: SP-2101 | description: Fuel injector nozzle set | category: Fuel | unit_price_usd: 1180"
+        }
+      ],
+      "key_facts": [
+        "1180 unit_price_usd"
+      ],
+      "reference_answer": "The fuel category SP-2101 costs 1180 USD.",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::2"
+    },
+    {
+      "id": "q11",
+      "question": "What engine is compatible with the set for the fuel category SP-2101?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 551,
+          "end": 601,
+          "text": "00 | compatible_engine: Wärtsilä-6L32 | unit: each"
+        }
+      ],
+      "key_facts": [
+        "Wärtsilä-6L32"
+      ],
+      "reference_answer": "Wärtsilä-6L32",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::3"
+    },
+    {
+      "id": "q12",
+      "question": "how many biz days do I get for the stack?",
+      "case_type": "edge",
+      "subtype": "ambiguous",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 1314,
+          "end": 1361,
+          "text": "00 | compatible_engine: Alfa-S816 | unit: stack"
+        }
+      ],
+      "key_facts": [
+        "unit: stack"
+      ],
+      "reference_answer": "10 business days",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "ambiguous rewrite of: How many business days do I get for the stack category?"
+    },
+    {
+      "id": "q13",
+      "question": "how much does the boiler SP-3301 cost?",
+      "case_type": "edge",
+      "subtype": "ambiguous",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 602,
+          "end": 704,
+          "text": "Row 5 | sku: SP-3301 | description: Aux boiler flame detector | category: Boiler | unit_price_usd: 540"
+        }
+      ],
+      "key_facts": [
+        "540 unit_price_usd"
+      ],
+      "reference_answer": "The cost of the boiler category SP-3301 is $540.",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "ambiguous rewrite of: How much does the boiler category SP-3301 cost?"
+    },
+    {
+      "id": "q14",
+      "question": "Compare the lead times and MOQs between Nordic Marine Parts and Pacific Spares for their respective categories, and include the contact details for each supplier.",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "supplier_nordic_marine.pdf",
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "start": 102,
+          "end": 285,
+          "text": "Lead times (ex-stock unless noted):\n- Pump category (SP-100x): 5 business days\n- Fuel category (SP-210x): 12 business days (calibration batch)\n- Safety category (SP-440x): 7 business "
+        },
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 107,
+          "end": 267,
+          "text": "Lead times:\n- Boiler category (SP-330x): 9 business days\n- Separator category (SP-550x): 18 business days (factory order)\n- Deck category (SP-660x): 4 business "
+        }
+      ],
+      "key_facts": [
+        "Nordic Marine Parts' lead time for Fuel category (SP-210x) is 12 business days.",
+        "Nordic Marine Parts' contact is quotes@nordicmarine.example.",
+        "Pacific Spares Ltd's lead time for Separator category (SP-550x) is 18 business days (factory order)."
+      ],
+      "reference_answer": "Nordic Marine Parts has a lead time of 12 business days for the Fuel category (SP-210x) and a contact email of quotes@nordicmarine.example. Pacific Spares Ltd has a lead time of 18 business days for the Separator category (SP-550x) and can be contacted at sales@pacificspares.example.",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from supplier_nordic_marine.pdf::0 + supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q15",
+      "question": "What is the unit price and compatibility of the SP-1001 pump impeller from the spares_catalogue.csv file, and what is the minimum order quantity (MOQ) for a separator part from the supplier_pacific_spares.txt file?",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "spares_catalogue.csv",
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 0,
+          "end": 150,
+          "text": "Row 1 | sku: SP-1001 | description: Main seawater pump impeller | category: Pump | unit_price_usd: 420.00 | compatible_engine: MAN-6S50MC | unit: each"
+        },
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 273,
+          "end": 294,
+          "text": "MOQ:\n- SP-3301: MOQ 1"
+        }
+      ],
+      "key_facts": [
+        "SP-1001's unit price is $420.00",
+        "SP-1001 is compatible with MAN-6S50MC engine",
+        "SP-3301 has a MOQ of 1"
+      ],
+      "reference_answer": "The SP-1001 pump impeller from the spares_catalogue.csv file has a unit price of $420.00 and is compatible with the MAN-6S50MC engine. The minimum order quantity (MOQ) for a separator part from the supplier_pacific_spares.txt file is 1 unit of SP-3301.",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "generated from spares_catalogue.csv::0 + supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q16",
+      "question": "Could you explain the human resources policies for our crew members?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "generated; topic=crew HR"
+    },
+    {
+      "id": "q17",
+      "question": "Please provide a legal interpretation of the charter party contracts for our fleet.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "generated; topic=charter party legal interpretation"
+    },
+    {
+      "id": "q18",
+      "question": "I need a recommendation on the best purchase order software for our fleet.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "generated; topic=purchase order software"
+    },
+    {
+      "id": "q19",
+      "question": "I'm looking for legal advice on our fleet's insurance policies.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "generated; topic=insurance law"
+    },
+    {
+      "id": "q20",
+      "question": "Could you assist me with the legal procedures for our fleet's international shipping?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "generated; topic=charter party legal interpretation"
+    },
+    {
+      "id": "q21",
+      "question": "How many days do I get for the fuel category SP-210x?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_nordic_marine.pdf"
+      ],
+      "references": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "start": 181,
+          "end": 244,
+          "text": "- Fuel category (SP-210x): 12 business days (calibration batch)"
+        }
+      ],
+      "key_facts": [
+        "12 business days"
+      ],
+      "reference_answer": "You get 12 business days for the fuel category SP-210x.",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from supplier_nordic_marine.pdf::0"
+    },
+    {
+      "id": "q22",
+      "question": "How many business days do I get for the boiler category SP-330x?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 119,
+          "end": 163,
+          "text": "- Boiler category (SP-330x): 9 business days"
+        }
+      ],
+      "key_facts": [
+        "9 business days"
+      ],
+      "reference_answer": "9 business days",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q23",
+      "question": "How many business days do I get for separator parts?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "supplier_pacific_spares.txt"
+      ],
+      "references": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "start": 427,
+          "end": 523,
+          "text": "Rush surcharge +25% for separator parts under 10 business days (subject to factory confirmation)"
+        }
+      ],
+      "key_facts": [
+        "25% rush surcharge",
+        "10 business days"
+      ],
+      "reference_answer": "10 business days",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from supplier_pacific_spares.txt::0"
+    },
+    {
+      "id": "q24",
+      "question": "How much does the boiler category SP-3301 cost?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 602,
+          "end": 704,
+          "text": "Row 5 | sku: SP-3301 | description: Aux boiler flame detector | category: Boiler | unit_price_usd: 540"
+        }
+      ],
+      "key_facts": [
+        "540 unit_price_usd"
+      ],
+      "reference_answer": "The cost of the boiler category SP-3301 is $540.",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from spares_catalogue.csv::4"
+    },
+    {
+      "id": "q25",
+      "question": "How many business days do I get for the stack category?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 1314,
+          "end": 1361,
+          "text": "00 | compatible_engine: Alfa-S816 | unit: stack"
+        }
+      ],
+      "key_facts": [
+        "unit: stack"
+      ],
+      "reference_answer": "10 business days",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from spares_catalogue.csv::8"
+    },
+    {
+      "id": "q26",
+      "question": "how much does the fuel SP-2101 cost",
+      "case_type": "edge",
+      "subtype": "ambiguous",
+      "expected_sources": [
+        "spares_catalogue.csv"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 309,
+          "end": 401,
+          "text": "sku: SP-2101 | description: Fuel injector nozzle set | category: Fuel | unit_price_usd: 1180"
+        }
+      ],
+      "key_facts": [
+        "1180 unit_price_usd"
+      ],
+      "reference_answer": "The fuel category SP-2101 costs 1180 USD.",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "ambiguous rewrite of: How much does the fuel category SP-2101 cost?"
+    },
+    {
+      "id": "q27",
+      "question": "What is the unit price for the Emergency fire pump coupling (SP-4401) and how many units must be ordered at a minimum from Nordic Marine Parts for the safety category parts?",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "spares_catalogue.csv",
+        "supplier_nordic_marine.pdf"
+      ],
+      "references": [
+        {
+          "source": "spares_catalogue.csv",
+          "start": 918,
+          "end": 1060,
+          "text": "sku: SP-4401 | description: Emergency fire pump coupling | category: Safety | unit_price_usd: 310.00 | compatible_engine: Generic | unit: each"
+        },
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "start": 290,
+          "end": 432,
+          "text": "Minimum order quantities (MOQ):\n- SP-1001: MOQ 1\n- SP-1002: MOQ 2 kits\n- SP-2101: MOQ 1 set\n- SP-2102: MOQ 2\n- SP-4401: MOQ 1\n- SP-4402: MOQ 4"
+        }
+      ],
+      "key_facts": [
+        "unit_price_usd: 310.00",
+        "MOQ: 1"
+      ],
+      "reference_answer": "The unit price for the Emergency fire pump coupling (SP-4401) is $310.00 and a minimum of 1 unit must be ordered for safety category parts from Nordic Marine Parts.",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "generated from spares_catalogue.csv::6 + supplier_nordic_marine.pdf::0"
+    },
+    {
+      "id": "q28",
+      "question": "Could you help me with the payroll system for our fleet of ships?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "holdout",
+      "provenance": "generated; topic=crew HR"
+    },
+    {
+      "id": "q29",
+      "question": "I need help understanding the HR policies for our fleet's new crew members.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "holdout",
+      "provenance": "generated; topic=crew HR"
+    },
+    {
+      "id": "q30",
+      "question": "I'm interested in purchasing office supplies for our fleet's administrative team. Can you help with that?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "holdout",
+      "provenance": "generated; topic=purchase order software"
+    }
+  ],
+  "generation_stats": {
+    "attempts": {
+      "answerable": 22,
+      "cross_doc": 5,
+      "ambiguous": 3,
+      "out_of_scope": 9
+    },
+    "accepted": {
+      "answerable": 16,
+      "cross_doc": 3,
+      "ambiguous": 3,
+      "out_of_scope": 8
+    },
+    "rejected": {
+      "answerable": {
+        "question_copies_excerpt": 1,
+        "duplicate": 5
+      },
+      "cross_doc": {
+        "excerpt_not_found_in_document": 2
+      },
+      "out_of_scope": {
+        "policy_refusal_not_tied_to_refuse_list": 1
+      }
+    },
+    "thresholds": {
+      "question_excerpt_min_sim": 0.4,
+      "duplicate_sim": 0.92,
+      "oos_near_answerable_sim": 0.85,
+      "ambiguous_min_sim": 0.55
+    },
+    "final": {
+      "total": 30,
+      "dev": 20,
+      "holdout": 10,
+      "by_type": {
+        "answerable": 16,
+        "edge:ambiguous": 3,
+        "edge:cross_doc": 3,
+        "out_of_scope:policy_refusal": 8
+      },
+      "meets_minimum": true
+    }
+  },
+  "created_at": "2026-11-29T11:39:45+00:00"
+}

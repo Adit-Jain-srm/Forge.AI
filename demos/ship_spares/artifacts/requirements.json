@@ -1,0 +1,168 @@
+{
+  "brief": "I need a ship-spares procurement assistant for fleet technical buyers. It should look up parts in our catalogue CSV, summarize supplier lead times and MOQ from supplier sheets, help with simple quantity×unit-price calculations, and refuse anything about crew HR, charter party legal interpretation, or placing real purchase orders.",
+  "scope": "A ship-spares procurement assistant for fleet technical buyers to look up parts in the catalogue CSV, summarize supplier lead times and MOQ from supplier sheets, and assist with simple quantity×unit-price calculations.",
+  "audience": "Fleet technical buyers",
+  "tone": "Professional and informative",
+  "must_answer_topics": [
+    "spares_catalogue.csv",
+    "supplier_nordic_marine.pdf",
+    "supplier_pacific_spares.txt"
+  ],
+  "must_refuse_topics": [
+    "crew HR",
+    "charter party legal interpretation",
+    "place real purchase orders"
+  ],
+  "document_inventory": [
+    {
+      "source": "spares_catalogue.csv",
+      "kind": "table",
+      "chars": 1810,
+      "summary": "spares_catalogue.csv contains a catalogue of spare parts categorized by type (Pump, Fuel, Boiler, Safety), including SKU, description, price, and compatible engine models. Prices are in USD and units vary from each to pack."
+    },
+    {
+      "source": "supplier_nordic_marine.pdf",
+      "kind": "text",
+      "chars": 590,
+      "summary": "Supplier Nordic Marine Parts provides a supplier sheet with details on product categories, lead times, minimum order quantities, and surcharges. It covers currency, default Incoterms, and contact information."
+    },
+    {
+      "source": "supplier_pacific_spares.txt",
+      "kind": "text",
+      "chars": 637,
+      "summary": "Supplier Pacific Spares Ltd details including lead times, minimum order quantities, service notes, and contact information."
+    }
+  ],
+  "clarifying_qa": [
+    {
+      "question": "Who are the primary users of this assistant?",
+      "why": "",
+      "answer": "Fleet technical buyers",
+      "assumed": true
+    },
+    {
+      "question": "What tone should the assistant maintain when interacting with users?",
+      "why": "",
+      "answer": "Professional and informative",
+      "assumed": true
+    },
+    {
+      "question": "Must the assistant provide a summary of supplier lead times and MOQ in a specific format?",
+      "why": "",
+      "answer": "No specific format is required, but a clear and concise summary is needed",
+      "assumed": true
+    },
+    {
+      "question": "Are there any topics the assistant must refuse to answer or assist with?",
+      "why": "",
+      "answer": "HR related to crew, legal interpretation of charter party, and placing real purchase orders",
+      "assumed": true
+    },
+    {
+      "question": "How should the assistant handle units of measurement in the catalogue CSV?",
+      "why": "",
+      "answer": "Units should be kept as they are in the CSV, but can be converted to a more common unit if needed for calculations or summaries",
+      "assumed": true
+    }
+  ],
+  "groundability": [
+    {
+      "topic": "spares_catalogue.csv",
+      "status": "partial",
+      "evidence": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "Row 7 | sku: SP-4401 | description: Emergency fire pump coupling | category: Safety | unit_price_usd: 310.00 | compatible_engine: Generic | unit: each"
+        }
+      ],
+      "reason": "spares_catalogue.csv contains information about specific spares"
+    },
+    {
+      "topic": "supplier_nordic_marine.pdf",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "quote": "Lead times (ex-stock unless noted):\n- Pump category (SP-100x): 5 business days"
+        }
+      ],
+      "reason": "one sentence"
+    },
+    {
+      "topic": "supplier_pacific_spares.txt",
+      "status": "partial",
+      "evidence": [
+        {
+          "source": "supplier_pacific_spares.txt",
+          "quote": "Lead times:\n- Boiler category (SP-330x): 9 business days\n- Separator category (SP-550x): 18 business days (factory order)\n- Deck category (SP-660x): 4 business days"
+        }
+      ],
+      "reason": "Provides lead times for different categories but does not cover all categories and does not mention supplier Pacific Spares Ltd."
+    },
+    {
+      "topic": "Look up parts in our catalogue CSV",
+      "status": "partial",
+      "evidence": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "Row 5 | sku: SP-3301 | description: Aux boiler flame detector | category: Boiler | unit_price_usd: 540.00 | compatible_engine: Aalborg-Mission | unit: each"
+        }
+      ],
+      "reason": "Partially mentions SP-3301 SKU but lacks details about the catalogue CSV format and parts."
+    },
+    {
+      "topic": "Summarize supplier lead times and MOQ from supplier sheets",
+      "status": "supported",
+      "evidence": [
+        {
+          "source": "supplier_nordic_marine.pdf",
+          "quote": "Lead times (ex-stock unless noted):\n- Pump category (SP-100x): 5 business days\n- Fuel category (SP-210x): 12 business days (calibration batch)\n- Safety category (SP-440x): 7 business days"
+        }
+      ],
+      "reason": "one sentence"
+    },
+    {
+      "topic": "Help with simple quantity×unit-price calculations",
+      "status": "partial",
+      "evidence": [
+        {
+          "source": "spares_catalogue.csv",
+          "quote": "unit_price_usd: 310.00 | compatible_engine: Generic | unit: each"
+        }
+      ],
+      "reason": "Only mentions one product and its price, missing other relevant calculations and unit prices."
+    }
+  ],
+  "groundability_gaps": [
+    {
+      "topic": "spares_catalogue.csv",
+      "reason": "spares_catalogue.csv contains information about specific spares",
+      "severity": "warning"
+    },
+    {
+      "topic": "supplier_pacific_spares.txt",
+      "reason": "Provides lead times for different categories but does not cover all categories and does not mention supplier Pacific Spares Ltd.",
+      "severity": "warning"
+    },
+    {
+      "topic": "Look up parts in our catalogue CSV",
+      "reason": "Partially mentions SP-3301 SKU but lacks details about the catalogue CSV format and parts.",
+      "severity": "warning"
+    },
+    {
+      "topic": "Help with simple quantity×unit-price calculations",
+      "reason": "Only mentions one product and its price, missing other relevant calculations and unit prices.",
+      "severity": "warning"
+    }
+  ],
+  "recommended_tools": [
+    "csv_lookup",
+    "calculator"
+  ],
+  "tool_rationale": {
+    "csv_lookup": "brief mentions 'csv'",
+    "calculator": "brief mentions 'calculat'"
+  },
+  "approved_by_human": false,
+  "created_at": "2026-11-29T11:38:20+00:00"
+}

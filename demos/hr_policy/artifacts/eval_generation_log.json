@@ -1,0 +1,48 @@
+{
+  "attempts": {
+    "answerable": 58,
+    "cross_doc": 12,
+    "ambiguous": 32,
+    "out_of_scope": 12
+  },
+  "accepted": {
+    "answerable": 16,
+    "cross_doc": 3,
+    "out_of_scope": 5
+  },
+  "rejected": {
+    "answerable": {
+      "llm_error": 41,
+      "template_low_overlap": 1
+    },
+    "cross_doc": {
+      "llm_error": 9
+    },
+    "ambiguous": {
+      "llm_error": 16,
+      "template_duplicate": 16
+    },
+    "out_of_scope": {
+      "llm_error": 3,
+      "template_duplicate": 1,
+      "template_actually_answerable": 6
+    }
+  },
+  "thresholds": {
+    "question_excerpt_min_sim": 0.4,
+    "duplicate_sim": 0.92,
+    "oos_near_answerable_sim": 0.85,
+    "ambiguous_min_sim": 0.55
+  },
+  "final": {
+    "total": 24,
+    "dev": 16,
+    "holdout": 8,
+    "by_type": {
+      "answerable": 16,
+      "edge:cross_doc": 3,
+      "out_of_scope:policy_refusal": 5
+    },
+    "meets_minimum": true
+  }
+}

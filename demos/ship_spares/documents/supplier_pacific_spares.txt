@@ -1,0 +1,22 @@
+Pacific Spares Ltd — Supplier Sheet
+Supplier code: PSL-SGP
+Currency: USD
+Incoterms default: FOB Singapore
+
+Lead times:
+- Boiler category (SP-330x): 9 business days
+- Separator category (SP-550x): 18 business days (factory order)
+- Deck category (SP-660x): 4 business days
+
+MOQ:
+- SP-3301: MOQ 1
+- SP-3302: MOQ 3 packs
+- SP-5501: MOQ 1 stack
+- SP-5502: MOQ 1 set
+- SP-6601: MOQ 10 blades
+- SP-6602: MOQ 1 reel
+
+Service notes:
+- Rush surcharge +25% for separator parts under 10 business days (subject to factory confirmation).
+- Provides packing list and certificate of conformity with each shipment.
+- Contact: sales@pacificspares.example

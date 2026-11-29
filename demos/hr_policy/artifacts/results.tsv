@@ -1,0 +1,3 @@
+iteration	decision	fix_type	target	dev_crag_before	dev_crag_after	holdout_crag_before	holdout_crag_after	description
+1	discard	prompt.rule	prompt_defect	0.7500	0.7500	0.0000	0.0000	prompt rule added: "Answer the exact question in the first sentence using the specific figures and conditions from the context, then cite the source file."
+2	discard	retrieval.top_k	prompt_defect	0.7500	0.7500	0.0000	0.0000	retrieval: top_k 6 -> 8

@@ -1,0 +1,27 @@
+OceanCarrier Remote Work & Hybrid Policy
+Document ID: HR-REMOTE-2024
+Effective: 1 March 2024
+Applies to: Shore staff in roles designated hybrid-eligible by People Ops.
+
+1. Eligibility
+- Hybrid-eligible roles may work remotely up to 3 days per week.
+- Core collaboration days are Tuesday and Thursday; presence in the assigned office is required those days unless an exception is approved.
+- Fully remote arrangements require VP approval and are reviewed quarterly.
+
+2. Equipment
+- The company provides a laptop and headset.
+- Home office stipends of USD 250 are available once per 24 months via the expenses system (see Expense Policy).
+
+3. Availability
+- Staff must be reachable on Teams during local core hours 10:00–16:00.
+- Response expectation for internal messages during core hours is within 2 hours.
+
+4. Security
+- Use only company-managed devices for accessing HRIS, payroll, and customer data.
+- Public Wi-Fi requires the company VPN.
+
+5. International Remote Work
+- Working from a country other than the employment country for more than 10 working days in a rolling 90-day window requires Tax & Mobility pre-clearance.
+- Unauthorized cross-border remote work may result in policy escalation.
+
+Contact: people.ops@oceancarrier.example

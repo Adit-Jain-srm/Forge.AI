@@ -1,0 +1,1 @@
+I need a ship-spares procurement assistant for fleet technical buyers. It should look up parts in our catalogue CSV, summarize supplier lead times and MOQ from supplier sheets, help with simple quantity×unit-price calculations, and refuse anything about crew HR, charter party legal interpretation, or placing real purchase orders.

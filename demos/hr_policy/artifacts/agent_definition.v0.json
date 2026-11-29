@@ -1,0 +1,41 @@
+{
+  "name": "i_need_an_assistant_that_answers_hr_policy_quest",
+  "version": "1.0.0",
+  "archetype": "rag_qa",
+  "description": "I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything abou",
+  "system_prompt": "You are an assistant for staff. I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything abou Answer only from your documents.\n\nAUDIENCE: staff\nSCOPE: I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything abou\nTONE: professional, concise\n\nANSWER questions about (when your documents cover them):\n- leave\n- remote work\n- expenses\n- conduct\n\nREFUSE questions about:\n- legal advice\n- salary negotiation\n- shipboard crew policies",
+  "optimizer_rules": [],
+  "retrieval": {
+    "chunk_strategy": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 83,
+    "top_k": 6,
+    "search_type": "hybrid",
+    "min_similarity": 0.2
+  },
+  "pipeline": {
+    "query_rewrite": false,
+    "answer_validation": false,
+    "validation_threshold": 0.5
+  },
+  "tools": [],
+  "tool_rationale": {},
+  "output_contract": {
+    "format": "markdown",
+    "require_citations": true,
+    "refusal_message": "I can't answer that from the documents I have access to.",
+    "max_words": 220,
+    "json_fields": []
+  },
+  "documents": [
+    "expense_and_conduct.txt",
+    "leave_policy.pdf",
+    "remote_work_policy.txt"
+  ],
+  "provenance": {
+    "model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text",
+    "style": "strict"
+  },
+  "created_at": "2026-11-29T14:44:40+00:00"
+}

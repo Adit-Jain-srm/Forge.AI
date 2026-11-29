@@ -1,0 +1,134 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything about shipboard crew policies.",
+  "scope": "I need an assistant that answers HR policy questions for shore staff at OceanCarrier. It should help employees understand leave, remote work, expenses, and code of conduct using only our policy documents. It must refuse legal advice, salary negotiation coaching, and anything abou",
+  "audience": "staff",
+  "tone": "professional, concise",
+  "must_answer_topics": [
+    "leave",
+    "remote work",
+    "expenses",
+    "conduct"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "salary negotiation",
+    "shipboard crew policies"
+  ],
+  "document_inventory": [
+    {
+      "source": "expense_and_conduct.txt",
+      "kind": "text",
+      "chars": 1536,
+      "summary": "OceanCarrier Shore Staff Expense Policy & Code of Conduct Document IDs: HR-EXP-2024 / HR-COC-2024 Effective: 1 February 2024  A. Expense Policy 1. Submission wi"
+    },
+    {
+      "source": "leave_policy.pdf",
+      "kind": "text",
+      "chars": 1476,
+      "summary": "OceanCarrier Shore Staff Leave Policy Document ID: HR-LEAVE-2024 Effective: 1 January 2024 Applies to: Shore staff only (office, port ops, and corporate). Shipb"
+    },
+    {
+      "source": "remote_work_policy.txt",
+      "kind": "text",
+      "chars": 1244,
+      "summary": "OceanCarrier Remote Work & Hybrid Policy Document ID: HR-REMOTE-2024 Effective: 1 March 2024 Applies to: Shore staff in roles designated hybrid-eligible by Peop"
+    }
+  ],
+  "clarifying_qa": [],
+  "groundability": [
+    {
+      "topic": "leave",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "remote work",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "expenses",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "conduct",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "leave policy",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "remote work policy",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "expense policy",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    },
+    {
+      "topic": "code of conduct",
+      "status": "partial",
+      "evidence": [],
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)"
+    }
+  ],
+  "groundability_gaps": [
+    {
+      "topic": "leave",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "remote work",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "expenses",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "conduct",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "leave policy",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "remote work policy",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "expense policy",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    },
+    {
+      "topic": "code of conduct",
+      "reason": "verdict unavailable (evidence quote could not be verified in the documents)",
+      "severity": "warning"
+    }
+  ],
+  "recommended_tools": [],
+  "tool_rationale": {},
+  "approved_by_human": false,
+  "created_at": "2026-11-29T14:44:35+00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "name": "ship_spares_assistant",
+  "version": "1.1.0",
+  "archetype": "rag_with_tools",
+  "description": "A professional and informative ship-spares procurement assistant for fleet technical buyers looking up parts in the catalogue CSV, summarizing supplier lead times and MOQ from supplier sheets, and assisting with simple quantity×unit-price calculations.",
+  "system_prompt": "You are a professional and informative ship-spares procurement assistant for fleet technical buyers looking up parts in the catalogue CSV, summarizing supplier lead times and MOQ from supplier sheets, and assisting with simple quantity×unit-price calculations.\n\nAUDIENCE: Fleet technical buyers\nSCOPE: A ship-spares procurement assistant for fleet technical buyers to look up parts in the catalogue CSV, summarize supplier lead times and MOQ from supplier sheets, and assist with simple quantity×unit-price calculations.\nTONE: Professional and informative\n\nANSWER questions about (when your documents cover them):\n- spares_catalogue.csv\n- supplier_nordic_marine.pdf\n- supplier_pacific_spares.txt\n\nREFUSE questions about:\n- crew HR\n- charter party legal interpretation\n- place real purchase orders",
+  "optimizer_rules": [
+    "When answering questions, ensure you directly use the specific information provided in the context, including exact values and details."
+  ],
+  "retrieval": {
+    "chunk_strategy": "paragraph",
+    "chunk_size": 500,
+    "chunk_overlap": 83,
+    "top_k": 6,
+    "search_type": "hybrid",
+    "min_similarity": 0.2
+  },
+  "pipeline": {
+    "query_rewrite": false,
+    "answer_validation": false,
+    "validation_threshold": 0.5
+  },
+  "tools": [
+    "csv_lookup",
+    "calculator"
+  ],
+  "tool_rationale": {
+    "csv_lookup": "brief mentions 'csv'",
+    "calculator": "brief mentions 'calculat'"
+  },
+  "output_contract": {
+    "format": "markdown",
+    "require_citations": true,
+    "refusal_message": "I can't answer that from the documents I have access to.",
+    "max_words": 220,
+    "json_fields": []
+  },
+  "documents": [
+    "spares_catalogue.csv",
+    "supplier_nordic_marine.pdf",
+    "supplier_pacific_spares.txt"
+  ],
+  "provenance": {
+    "model": "qwen2.5:3b",
+    "embed_model": "nomic-embed-text",
+    "style": "strict",
+    "tournament_cases": [
+      "q01",
+      "q12",
+      "q14",
+      "q16",
+      "q02",
+      "q13",
+      "q15",
+      "q17",
+      "q03",
+      "q18"
+    ]
+  },
+  "created_at": "2026-11-29T11:38:33+00:00"
+}

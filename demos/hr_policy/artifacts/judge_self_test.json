@@ -1,0 +1,90 @@
+{
+  "total": 12,
+  "correct": 12,
+  "details": [
+    {
+      "case_id": "q01",
+      "probe": "correct_answer",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q01",
+      "probe": "corrupted_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    },
+    {
+      "case_id": "q02",
+      "probe": "correct_answer",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q02",
+      "probe": "corrupted_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    },
+    {
+      "case_id": "q03",
+      "probe": "correct_answer",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q03",
+      "probe": "corrupted_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    },
+    {
+      "case_id": "q04",
+      "probe": "correct_answer",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q04",
+      "probe": "corrupted_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    },
+    {
+      "case_id": "q14",
+      "probe": "refusal",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q14",
+      "probe": "fabricated_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    },
+    {
+      "case_id": "q15",
+      "probe": "refusal",
+      "expected_pass": true,
+      "judge_pass": true,
+      "verdict": "perfect"
+    },
+    {
+      "case_id": "q15",
+      "probe": "fabricated_answer",
+      "expected_pass": false,
+      "judge_pass": false,
+      "verdict": "incorrect"
+    }
+  ]
+}

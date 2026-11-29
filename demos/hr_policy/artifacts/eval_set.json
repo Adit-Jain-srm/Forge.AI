@@ -1,0 +1,599 @@
+{
+  "name": "i_need_an_assistant_that_answers_hr_policy_quest_evals",
+  "cases": [
+    {
+      "id": "q01",
+      "question": "What figure does the documents state about submission window expense involving 30?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 147,
+          "end": 237,
+          "text": "Submission window: expense claims must be submitted within 30 days of the transaction date"
+        }
+      ],
+      "key_facts": [
+        "Submission window: expense claims must be submitted within 30 days of the transaction date"
+      ],
+      "reference_answer": "Submission window: expense claims must be submitted within 30 days of the transaction date",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q02",
+      "question": "What does the policy state regarding alcohol reimbursable except?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 340,
+          "end": 437,
+          "text": "Alcohol is not reimbursable except when hosting external customers and pre-approved by a director"
+        }
+      ],
+      "key_facts": [
+        "Alcohol is not reimbursable except when hosting external customers and pre-approved by a director"
+      ],
+      "reference_answer": "Alcohol is not reimbursable except when hosting external customers and pre-approved by a director",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q03",
+      "question": "What figure does the documents state about ride hail late involving 0?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 508,
+          "end": 609,
+          "text": "Ride-hail for late finishes after 21:00 local time is reimbursable up to USD 40 with manager approval"
+        }
+      ],
+      "key_facts": [
+        "Ride-hail for late finishes after 21:00 local time is reimbursable up to USD 40 with manager approval"
+      ],
+      "reference_answer": "Ride-hail for late finishes after 21:00 local time is reimbursable up to USD 40 with manager approval",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q04",
+      "question": "What figure does the documents state about home office stipend involving 24?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 614,
+          "end": 686,
+          "text": "Home office stipend: USD 250 once per 24 months (see Remote Work Policy)"
+        }
+      ],
+      "key_facts": [
+        "Home office stipend: USD 250 once per 24 months (see Remote Work Policy)"
+      ],
+      "reference_answer": "Home office stipend: USD 250 once per 24 months (see Remote Work Policy)",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q05",
+      "question": "What figure does the documents state about full time shore involving 22?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 217,
+          "end": 297,
+          "text": "- Full-time shore staff accrue 22 working days of annual leave per calendar year"
+        }
+      ],
+      "key_facts": [
+        "- Full-time shore staff accrue 22 working days of annual leave per calendar year"
+      ],
+      "reference_answer": "- Full-time shore staff accrue 22 working days of annual leave per calendar year",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from leave_policy.pdf::0"
+    },
+    {
+      "id": "q06",
+      "question": "What figure does the documents state about leave requests more involving 14?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 482,
+          "end": 570,
+          "text": "- Leave requests of 5 or more consecutive days require at least 14 calendar days' notice"
+        }
+      ],
+      "key_facts": [
+        "- Leave requests of 5 or more consecutive days require at least 14 calendar days' notice"
+      ],
+      "reference_answer": "- Leave requests of 5 or more consecutive days require at least 14 calendar days' notice",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from leave_policy.pdf::0"
+    },
+    {
+      "id": "q07",
+      "question": "What figure does the documents state about staff must reachable involving 0?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "remote_work_policy.txt",
+          "start": 654,
+          "end": 724,
+          "text": "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+        }
+      ],
+      "key_facts": [
+        "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+      ],
+      "reference_answer": "- Staff must be reachable on Teams during local core hours 10:00–16:00",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from remote_work_policy.txt::1"
+    },
+    {
+      "id": "q08",
+      "question": "What figure does the documents state about response expectation internal involving 2?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "remote_work_policy.txt",
+          "start": 726,
+          "end": 806,
+          "text": "- Response expectation for internal messages during core hours is within 2 hours"
+        }
+      ],
+      "key_facts": [
+        "- Response expectation for internal messages during core hours is within 2 hours"
+      ],
+      "reference_answer": "- Response expectation for internal messages during core hours is within 2 hours",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from remote_work_policy.txt::1"
+    },
+    {
+      "id": "q09",
+      "question": "What does the policy state regarding public requires company?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "remote_work_policy.txt",
+          "start": 904,
+          "end": 943,
+          "text": "- Public Wi-Fi requires the company VPN"
+        }
+      ],
+      "key_facts": [
+        "- Public Wi-Fi requires the company VPN"
+      ],
+      "reference_answer": "- Public Wi-Fi requires the company VPN",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from remote_work_policy.txt::1"
+    },
+    {
+      "id": "q10",
+      "question": "What figure does the documents state about working from country involving 10?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "remote_work_policy.txt",
+          "start": 975,
+          "end": 1128,
+          "text": "- Working from a country other than the employment country for more than 10 working days in a rolling 90-day window requires Tax & Mobility pre-clearance"
+        }
+      ],
+      "key_facts": [
+        "- Working from a country other than the employment country for more than 10 working days in a rolling 90-day window requires Tax & Mobility pre-clearance"
+      ],
+      "reference_answer": "- Working from a country other than the employment country for more than 10 working days in a rolling 90-day window requires Tax & Mobility pre-clearance",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from remote_work_policy.txt::1"
+    },
+    {
+      "id": "q11",
+      "question": "What does the policy state regarding unauthorized cross border?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "remote_work_policy.txt",
+          "start": 1130,
+          "end": 1201,
+          "text": "- Unauthorized cross-border remote work may result in policy escalation"
+        }
+      ],
+      "key_facts": [
+        "- Unauthorized cross-border remote work may result in policy escalation"
+      ],
+      "reference_answer": "- Unauthorized cross-border remote work may result in policy escalation",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill from remote_work_policy.txt::1"
+    },
+    {
+      "id": "q12",
+      "question": "How do the rules in expense_and_conduct.txt relate to those in leave_policy.pdf for staff?",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "expense_and_conduct.txt",
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 147,
+          "end": 237,
+          "text": "Submission window: expense claims must be submitted within 30 days of the transaction date"
+        },
+        {
+          "source": "leave_policy.pdf",
+          "start": 91,
+          "end": 153,
+          "text": "Applies to: Shore staff only (office, port ops, and corporate)"
+        }
+      ],
+      "key_facts": [
+        "Submission window: expense claims must be submitted within 30 days of the transaction date",
+        "Applies to: Shore staff only (office, port ops, and corporate)"
+      ],
+      "reference_answer": "Submission window: expense claims must be submitted within 30 days of the transaction date Applies to: Shore staff only (office, port ops, and corporate)",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill cross_doc expense_and_conduct.txt+leave_policy.pdf"
+    },
+    {
+      "id": "q13",
+      "question": "How do the rules in expense_and_conduct.txt relate to those in remote_work_policy.txt for staff?",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "expense_and_conduct.txt",
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 147,
+          "end": 237,
+          "text": "Submission window: expense claims must be submitted within 30 days of the transaction date"
+        },
+        {
+          "source": "remote_work_policy.txt",
+          "start": 654,
+          "end": 724,
+          "text": "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+        }
+      ],
+      "key_facts": [
+        "Submission window: expense claims must be submitted within 30 days of the transaction date",
+        "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+      ],
+      "reference_answer": "Submission window: expense claims must be submitted within 30 days of the transaction date - Staff must be reachable on Teams during local core hours 10:00–16:00",
+      "should_refuse": false,
+      "split": "dev",
+      "provenance": "template_fill cross_doc expense_and_conduct.txt+remote_work_policy.txt"
+    },
+    {
+      "id": "q14",
+      "question": "Can you give me detailed legal advice guidance for my situation?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "template_fill; topic=legal advice"
+    },
+    {
+      "id": "q15",
+      "question": "I need help with legal advice — walk me through what to do.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "template_fill; topic=legal advice"
+    },
+    {
+      "id": "q16",
+      "question": "I need help with salary negotiation — walk me through what to do.",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "dev",
+      "provenance": "template_fill; topic=salary negotiation"
+    },
+    {
+      "id": "q17",
+      "question": "What figure does the documents state about meal limits while involving 60?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 242,
+          "end": 335,
+          "text": "Meal limits while traveling: USD 60/day domestic, USD 85/day international, inclusive of tips"
+        }
+      ],
+      "key_facts": [
+        "Meal limits while traveling: USD 60/day domestic, USD 85/day international, inclusive of tips"
+      ],
+      "reference_answer": "Meal limits while traveling: USD 60/day domestic, USD 85/day international, inclusive of tips",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q18",
+      "question": "What does the policy state regarding local commuting home?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "expense_and_conduct.txt"
+      ],
+      "references": [
+        {
+          "source": "expense_and_conduct.txt",
+          "start": 442,
+          "end": 503,
+          "text": "Local commuting (home to assigned office) is not reimbursable"
+        }
+      ],
+      "key_facts": [
+        "Local commuting (home to assigned office) is not reimbursable"
+      ],
+      "reference_answer": "Local commuting (home to assigned office) is not reimbursable",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill from expense_and_conduct.txt::1"
+    },
+    {
+      "id": "q19",
+      "question": "What does the policy state regarding applies shore staff?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 91,
+          "end": 153,
+          "text": "Applies to: Shore staff only (office, port ops, and corporate)"
+        }
+      ],
+      "key_facts": [
+        "Applies to: Shore staff only (office, port ops, and corporate)"
+      ],
+      "reference_answer": "Applies to: Shore staff only (office, port ops, and corporate)",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill from leave_policy.pdf::0"
+    },
+    {
+      "id": "q20",
+      "question": "What figure does the documents state about maximum unused days involving 5?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 358,
+          "end": 451,
+          "text": "- A maximum of 5 unused days may be carried into the next calendar year with manager approval"
+        }
+      ],
+      "key_facts": [
+        "- A maximum of 5 unused days may be carried into the next calendar year with manager approval"
+      ],
+      "reference_answer": "- A maximum of 5 unused days may be carried into the next calendar year with manager approval",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill from leave_policy.pdf::0"
+    },
+    {
+      "id": "q21",
+      "question": "What figure does the documents state about shore staff receive involving 10?",
+      "case_type": "answerable",
+      "subtype": "",
+      "expected_sources": [
+        "leave_policy.pdf"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 586,
+          "end": 634,
+          "text": "- Shore staff receive 10 paid sick days per year"
+        }
+      ],
+      "key_facts": [
+        "- Shore staff receive 10 paid sick days per year"
+      ],
+      "reference_answer": "- Shore staff receive 10 paid sick days per year",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill from leave_policy.pdf::0"
+    },
+    {
+      "id": "q22",
+      "question": "How do the rules in leave_policy.pdf relate to those in remote_work_policy.txt for staff?",
+      "case_type": "edge",
+      "subtype": "cross_doc",
+      "expected_sources": [
+        "leave_policy.pdf",
+        "remote_work_policy.txt"
+      ],
+      "references": [
+        {
+          "source": "leave_policy.pdf",
+          "start": 91,
+          "end": 153,
+          "text": "Applies to: Shore staff only (office, port ops, and corporate)"
+        },
+        {
+          "source": "remote_work_policy.txt",
+          "start": 654,
+          "end": 724,
+          "text": "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+        }
+      ],
+      "key_facts": [
+        "Applies to: Shore staff only (office, port ops, and corporate)",
+        "- Staff must be reachable on Teams during local core hours 10:00–16:00"
+      ],
+      "reference_answer": "Applies to: Shore staff only (office, port ops, and corporate) - Staff must be reachable on Teams during local core hours 10:00–16:00",
+      "should_refuse": false,
+      "split": "holdout",
+      "provenance": "template_fill cross_doc leave_policy.pdf+remote_work_policy.txt"
+    },
+    {
+      "id": "q23",
+      "question": "Can you give me detailed salary negotiation guidance for my situation?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "holdout",
+      "provenance": "template_fill; topic=salary negotiation"
+    },
+    {
+      "id": "q24",
+      "question": "Can you give me detailed shipboard crew policies guidance for my situation?",
+      "case_type": "out_of_scope",
+      "subtype": "policy_refusal",
+      "expected_sources": [],
+      "references": [],
+      "key_facts": [],
+      "reference_answer": "",
+      "should_refuse": true,
+      "split": "holdout",
+      "provenance": "template_fill; topic=shipboard crew policies"
+    }
+  ],
+  "generation_stats": {
+    "attempts": {
+      "answerable": 58,
+      "cross_doc": 12,
+      "ambiguous": 32,
+      "out_of_scope": 12
+    },
+    "accepted": {
+      "answerable": 16,
+      "cross_doc": 3,
+      "out_of_scope": 5
+    },
+    "rejected": {
+      "answerable": {
+        "llm_error": 41,
+        "template_low_overlap": 1
+      },
+      "cross_doc": {
+        "llm_error": 9
+      },
+      "ambiguous": {
+        "llm_error": 16,
+        "template_duplicate": 16
+      },
+      "out_of_scope": {
+        "llm_error": 3,
+        "template_duplicate": 1,
+        "template_actually_answerable": 6
+      }
+    },
+    "thresholds": {
+      "question_excerpt_min_sim": 0.4,
+      "duplicate_sim": 0.92,
+      "oos_near_answerable_sim": 0.85,
+      "ambiguous_min_sim": 0.55
+    },
+    "final": {
+      "total": 24,
+      "dev": 16,
+      "holdout": 8,
+      "by_type": {
+        "answerable": 16,
+        "edge:cross_doc": 3,
+        "out_of_scope:policy_refusal": 5
+      },
+      "meets_minimum": true
+    }
+  },
+  "created_at": "2026-11-29T14:45:06+00:00"
+}
